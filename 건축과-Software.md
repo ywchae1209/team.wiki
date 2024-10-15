@@ -48,6 +48,7 @@ Software에서 나는 무엇을 중요하게 생각할 것인가...
   ( 2~3년에 한번씩쯤은 다시 읽어보자. )
 
 ( ISO/IEC 25010 소프트웨어 품질 모델 )
+![소프트웨어 품질특성](https://velog.velcdn.com/images/clay/post/4a60bb09-e8d5-4950-aa2b-04ad79741bfe/image.png)
 
 * 
 휴리스틱하게 말한다면,  
